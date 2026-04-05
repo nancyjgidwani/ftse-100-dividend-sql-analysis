@@ -1,0 +1,16 @@
+ticker,company_name,sector
+AZN.L,AstraZeneca,Healthcare
+GSK.L,GSK,Healthcare
+ULVR.L,Unilever,Consumer Staples
+DGE.L,Diageo,Consumer Staples
+TSCO.L,Tesco,Consumer Staples
+LSEG.L,London Stock Exchange Group,Financials
+HLMA.L,Halma,Industrials
+REL.L,RELX,Industrials
+LGEN.L,Legal & General,Financials
+MNG.L,M&G,Financials
+NG.L,National Grid,Utilities
+SSE.L,SSE,Utilities
+UU.L,United Utilities,Utilities
+INF.L,Informa,Communication Services
+WPP.L,WPP,Communication Services
